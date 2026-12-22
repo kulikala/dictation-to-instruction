@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dictation-to-instruction",
+  "description": "dictation-to-instruction のプラグインのマーケットプレイス",
+  "owner": {
+    "name": "Kaz Namba"
+  },
+  "plugins": [
+    {
+      "name": "dictation-to-instruction",
+      "description": "音声入力で入った日本語の指示を、句読点を打ち直し、常体の「〜せよ。」で終わる指示文に整える",
+      "version": "0.1.0",
+      "author": {
+        "name": "Kaz Namba"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/kulikala/dictation-to-instruction",
+      "repository": "https://github.com/kulikala/dictation-to-instruction",
+      "license": "MIT"
+    }
+  ]
+}
